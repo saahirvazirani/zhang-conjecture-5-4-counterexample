@@ -25,7 +25,7 @@ Candice X. T. Zhang, *Newton polytopes of immanants of some combinatorial matric
 
 The conjecture is stated as open in the source. The author verified it "for all possible partitions of size less than or equal to 9". For rank 3, that range contains only λ = (3,3,3).
 
-The paper has no citations on OpenAlex, is not listed on Left to Solve, and has no GitHub issues, PRs, or tracker entries. A GitHub code and PR search on Dec 6, 2026 found only arXiv-RSS mirrors. Its *Conjecture 5.3*, about border-strip E-polynomials, was refuted separately in [infinityscroll/border-strip-lorentzian-counterexamples](https://github.com/infinityscroll/border-strip-lorentzian-counterexamples). That is a different conjecture. An AI-written note by A. Iriart (Nov 2026, astrelys.github.io) studies a weighted rank-two family and says "the general Giambelli-immanant conjecture remains open". Our counterexample has rank 3.
+OpenAlex lists no citations of the paper (checked Dec 6, 2026). A GitHub code search for the arXiv number and for Conjecture 5.4 on Dec 6, 2026 found only arXiv-RSS mirrors and this project's own files. Conjecture 5.4 first appears in arXiv v2; v1 has no Lorentzian section. Its *Conjecture 5.3*, about border-strip E-polynomials, was refuted separately in [infinityscroll/border-strip-lorentzian-counterexamples](https://github.com/infinityscroll/border-strip-lorentzian-counterexamples). That is a different conjecture. A note by Astrée Iriart (v1.0.0, 22 Oct 2026, astrelys.github.io, AIRP-S5NG-YS8L-3H5M) classifies Lorentzianity for a weighted rank-two Giambelli family and says that "the general Giambelli-immanant conjecture remains open". Our counterexample has rank 3.
 
 ## The counterexample
 
@@ -84,4 +84,4 @@ theorem not_isLorentzian_normalize_immanant :
 
 `IsLorentzian` is the Brändén–Huh characterization used in the write-up (M-convex support and at most one positive Hessian eigenvalue). The proof shows that the Hessian of `∂₁⁴∂₂³∂₃²∂₄ N(Imm_{(2,1)} G_{(3,3,3,3)})` is the matrix above and has two positive eigenvalues. The sixteen Hessian coefficients are identified with the immanant, defined from hook Schur functions (SSYT) and the Frobenius formula for `χ^{(2,1)}`, by `native_decide`. There is no `sorry`. `#print axioms` is `propext`, `Classical.choice`, `Quot.sound`, and sixteen `native_decide` axioms (one per coefficient). `Lean.ofReduceBool` does not appear. Build steps, the axiom list, and the trust boundary are in [`lean/README.md`](lean/README.md).
 
-*Provenance: found and checked with an AI assistant (Grok Bot). Not externally peer reviewed.*
+*Provenance: found with the help of AI tools; the computations were checked by the author (Saahir Vazirani). Not externally peer reviewed.*
