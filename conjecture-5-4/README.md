@@ -65,7 +65,7 @@ The script prints the Hessians and ends with `RESULT: COUNTEREXAMPLE VERIFIED (.
 
 The two methods agree on all 2661 monomials in 6 variables. The script also checks the Giambelli identity det G<sub>λ</sub> = s<sub>λ</sub>. It certifies the inertia in two ways: the exact Faddeev–LeVerrier charpoly with Descartes' rule, and the isotropic-block argument.
 
-The search code (Sage/passagemath) is in [`code/supplementary/`](code/supplementary/): `lor.py` runs the full Lorentzian test, and `lor_hess.py` runs the Hessian test with up to |λ| variables. `lor.py` reproduces Zhang's own non-Lorentzian Jacobi–Trudi example (Problem 5.2: (3,2)/(1), ν = (2)).
+The search code (Sage/passagemath) is in [`code/supplementary/`](code/supplementary/): `lor.py` runs the full Lorentzian test, and `lor_hess.py` runs the Hessian test with up to |λ| variables. `check_size_le_9.py` (needs sympy) independently reproduces Zhang's claim that the conjecture holds for all |λ| ≤ 9: 148 (λ, ν) pairs, no Hessian failures. `lor.py` reproduces Zhang's own non-Lorentzian Jacobi–Trudi example (Problem 5.2: (3,2)/(1), ν = (2)).
 
 - [`data/counterexample.json`](data/counterexample.json): λ, ν, I, the expected Hessian. The script reads this file.
 - [`data/search_log.txt`](data/search_log.txt): search bounds and every failure found
