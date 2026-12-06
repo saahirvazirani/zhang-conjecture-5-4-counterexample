@@ -1,0 +1,116 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{conjecture}{Conjecture}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}\newtheorem{remark}{Remark}
+\newcommand{\Imm}{\mathrm{Imm}}
+\title{A counterexample to Zhang's Lorentzian conjecture\\ for immanants of Giambelli matrices}
+\author{conjecture-counterexamples project (AI-assisted; not externally peer reviewed)}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+C.~X.~T.~Zhang conjectured that for every partition $\lambda$ of rank $k$ and every $\nu\vdash k$, the normalization
+$N(\Imm_\nu G_\lambda)$ of the $\nu$-immanant of the Giambelli matrix $G_\lambda$ is a Lorentzian polynomial
+(Conjecture~5.4 of arXiv:2604.06615). She verified it for all $|\lambda|\le9$. We show that it fails for
+$\lambda=(3,3,3,3)$ (rank 3) and $\nu=(2,1)$. In four variables, the Hessian of
+$\partial_1^4\partial_2^3\partial_3^2\partial_4\,N(\Imm_{(2,1)}G_{(3,3,3,3)})$ is
+\[
+H=\begin{pmatrix}0&0&2&3\\0&0&3&6\\2&3&3&16\\3&6&16&16\end{pmatrix},
+\]
+which has two positive eigenvalues. The failure persists in every number $n\ge4$ of variables, including $n=12=|\lambda|$.
+Every coefficient is computed exactly by two independent methods.
+\end{abstract}
+
+\section{The conjecture}
+Let $\lambda$ be a partition of rank $k$ (the side of its Durfee square), with Frobenius coordinates
+$(\alpha\mid\beta)=(\alpha_1,\dots,\alpha_k\mid\beta_1,\dots,\beta_k)$, where $\alpha_i=\lambda_i-i$ and
+$\beta_i=\lambda'_i-i$. The \emph{Giambelli matrix} is $G_\lambda=\bigl(s_{(\alpha_i\mid\beta_j)}\bigr)_{i,j=1}^k$. Its
+entries are hook Schur functions $s_{(a\mid b)}=s_{(a+1,1^b)}$, and $\det G_\lambda=s_\lambda$. For $\nu\vdash k$, the
+immanant is $\Imm_\nu A=\sum_{w\in S_k}\chi^\nu(w)\prod_i A_{i,w(i)}$. For a polynomial $f=\sum_\alpha c_\alpha x^\alpha$,
+the normalization is $N(f)=\sum_\alpha c_\alpha\,x^\alpha/\alpha!$. A homogeneous polynomial $g$ of degree $d$ with
+nonnegative coefficients is \emph{Lorentzian} \cite{BH} iff its support is M-convex and, for all
+$i_1,\dots,i_{d-2}$, the quadratic form $\partial_{i_1}\cdots\partial_{i_{d-2}}g$ has at most one positive eigenvalue.
+
+\begin{conjecture}[{\cite[Conj.~5.4]{Z}}]
+Let $\lambda$ be a partition of rank $k$. Then for any partition $\nu\vdash k$, the polynomial $N(\Imm_\nu G_\lambda)$ is
+Lorentzian.
+\end{conjecture}
+As in \cite{Z}, symmetric functions are read as symmetric polynomials in finitely many variables. Zhang proved that
+$\Imm_\nu G_\lambda$ is SNP and that its Newton polytope is a $\lambda$-permutahedron (Theorem~1.5). She verified
+Conjecture~5.4 ``for all possible partitions of size less than or equal to 9''. For rank $k=3$ that range contains only
+$\lambda=(3,3,3)$.
+
+\section{The counterexample}
+For $f=\sum_\alpha c_\alpha x^\alpha$ and a multi-index $I$ with $|I|=d-2$, we have
+$\partial^I N(f)=\sum_{|\beta|=2}c_{I+\beta}\,x^\beta/\beta!$. So the Hessian of $\partial^I N(f)$ is the matrix
+$H_{ij}=c_{I+e_i+e_j}$.
+
+\begin{theorem}
+Let $\lambda=(3,3,3,3)=(2,1,0\mid3,2,1)$, $\nu=(2,1)$, $f=\Imm_{(2,1)}G_\lambda(x_1,\dots,x_4)$ (degree 12), and
+$I=(4,3,2,1)$. Then the Hessian of $\partial^I N(f)$ is the matrix $H$ in the abstract, and $H$ has exactly two
+positive eigenvalues. Hence $N(f)$ is not Lorentzian, and Conjecture~5.4 is false.
+\end{theorem}
+\begin{proof}
+The entries are $c_{(6,3,2,1)}=0$, $c_{(5,4,2,1)}=0$, $c_{(4,5,2,1)}=0$, $c_{(4,3,4,1)}=c_{(4,4,3,1)}$, and so on. They
+were computed by the two methods of \S3. The top-left $2\times2$ block of $H$ vanishes, and the off-diagonal block
+$B=\left(\begin{smallmatrix}2&3\\3&6\end{smallmatrix}\right)$ has $\det B=3\neq0$. So $\det H=(\det B)^2=9\neq0$, and
+$\mathrm{span}(e_1,e_2)$ is a $2$-dimensional totally isotropic subspace. A nonsingular symmetric $4\times4$ matrix with
+a $2$-dimensional isotropic subspace has at most $2$ positive and at most $2$ negative eigenvalues, hence exactly $2$
+of each. Independently, the characteristic polynomial is $x^4-19x^3-266x^2-425x+9$. Its coefficient signs change
+twice, and since $H$ is symmetric all of its roots are real, so Descartes' rule counts the positive roots exactly. Both
+arguments give two positive eigenvalues.
+\end{proof}
+
+\begin{remark}[Any number of variables]
+Setting variables to $0$ preserves the Lorentzian property \cite{BH}, and normalization commutes with it. So
+$N(\Imm_{(2,1)}G_{(3,3,3,3)})$ is not Lorentzian in any $n\ge4$ variables. The verifier also checks this directly. With
+$I=(4,3,2,1,0,\dots,0)$, the $n\times n$ Hessian has exactly two positive eigenvalues for $n=5,6,12$. For $n=2,3$ we
+found no failure.
+\end{remark}
+
+\section{Verification}
+The script \texttt{code/verify\_counterexample.py} uses only the Python standard library and exact integer arithmetic.
+It reads \texttt{data/counterexample.json} and computes $\Imm_{(2,1)}G_{(3,3,3,3)}$ in $6$ variables (enough for every
+coefficient needed, also in $12$ variables, by symmetry) in two independent ways:
+\begin{enumerate}
+\item hook Schur polynomials by enumeration of semistandard tableaux, with characters from the Murnaghan--Nakayama rule;
+\item hook Schur polynomials as Jacobi--Trudi determinants in the $h_r$, with characters from the determinantal
+(Frobenius) formula as alternating sums of Young permutation characters.
+\end{enumerate}
+The two results agree on all 2661 monomials. The script also checks the Giambelli identity $\det G_\lambda=s_\lambda$,
+rebuilds $H$ directly from the 4-variable polynomials of both methods, and certifies the inertia with the exact
+characteristic polynomial (Faddeev--LeVerrier) and with the structural argument above. A separate Sage implementation
+(\texttt{code/supplementary/lor.py}) reproduces Zhang's Jacobi--Trudi non-Lorentzian example from Problem~5.2 and finds
+the same failure.
+
+\section{Search bounds}
+Using \texttt{code/supplementary/lor.py} (full test: M-convexity and all Hessians, $2\le m\le\min(6,|\lambda|)$
+variables for rank 2, $\le5$ for rank 3, $\le4$ for rank 4) and \texttt{lor\_hess.py} (Hessian condition with up to
+$m=|\lambda|$ variables), we found:
+\begin{itemize}
+\item Rank 2: no failure for $|\lambda|\le15$ with $m\le6$, nor for $|\lambda|\le11$ with $m\le|\lambda|$.
+\item Rank 3: no failure for $|\lambda|\le11$, with any $m\le|\lambda|$. The first failure is $\lambda=(3,3,3,3)$,
+$|\lambda|=12$. There are 14 failing pairs with $|\lambda|\le15$, all with $\nu=(2,1)$.
+\item Rank 4 ($|\lambda|=16,17,18$, $m\le4$): 8 failures, with $\nu=(2,2)$ and $\nu=(2,1,1)$.
+\end{itemize}
+So $\lambda=(3,3,3,3)$ is the smallest counterexample in $|\lambda|$, at least among $m\le|\lambda|$ variables for the
+Hessian condition. The complete log is \texttt{data/search\_log.txt}.
+
+\section{Status}
+At the time of writing (December 2026) we found no earlier counterexample to Conjecture~5.4. We checked web search,
+GitHub, OpenAlex (no citations of \cite{Z}), Left to Solve (the paper is not listed), and the AI-solution trackers.
+Conjecture~5.3 of the same paper, on border-strip $E$-polynomials, has been refuted independently
+(github.com/infinityscroll/border-strip-lorentzian-counterexamples). An AI-written note by A.~Iriart (Nov.~2026)
+treats a weighted rank-two family and states that the general Giambelli-immanant conjecture remains open. Our
+counterexample has rank three.
+
+\begin{thebibliography}{9}
+\bibitem{Z} C.~X.~T.~Zhang, \emph{Newton polytopes of immanants of some combinatorial matrices},
+arXiv:2604.06615v2 (2026), \url{https://arxiv.org/abs/2604.06615}; Proc.\ Edinb.\ Math.\ Soc.\ (2026), doi:10.1017/S0013091526101503.
+\bibitem{BH} P.~Br\"and\'en and J.~Huh, \emph{Lorentzian polynomials}, Ann.\ of Math.\ 192 (2020), 821--891.
+\end{thebibliography}
+\end{document}

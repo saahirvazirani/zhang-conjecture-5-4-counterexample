@@ -1,0 +1,55 @@
+deep/zhang_snp/lor_k2.log:done d 4 cases 6 bad 0 t 0.1
+deep/zhang_snp/lor_k2.log:done d 5 cases 22 bad 0 t 0.1
+deep/zhang_snp/lor_k2.log:done d 6 cases 72 bad 0 t 0.2
+deep/zhang_snp/lor_k2.log:done d 7 cases 152 bad 0 t 0.4
+deep/zhang_snp/lor_k2.log:done d 8 cases 292 bad 0 t 0.9
+deep/zhang_snp/lor_k2.log:done d 9 cases 492 bad 0 t 2.1
+deep/zhang_snp/lor_k2.log:done d 10 cases 792 bad 0 t 4.9
+deep/zhang_snp/lor_k2.log:done d 11 cases 1192 bad 0 t 10.8
+deep/zhang_snp/lor_k2.log:done d 12 cases 1742 bad 0 t 24.6
+deep/zhang_snp/lor_k2.log:done d 13 cases 2442 bad 0 t 51.5
+deep/zhang_snp/lor_k2.log:done d 14 cases 3352 bad 0 t 103.0
+deep/zhang_snp/lor_k2.log:done d 15 cases 4472 bad 0 t 196.3
+deep/zhang_snp/lor_k3.log:done d 9 cases 12 bad 0 t 0.2
+deep/zhang_snp/lor_k3.log:done d 10 cases 36 bad 0 t 0.3
+deep/zhang_snp/lor_k3.log:done d 11 cases 96 bad 0 t 0.9
+deep/zhang_snp/lor_k3.log:FAIL (3, 3, 3, 3) (2, 1) m 4 ('HESSIAN', (4, 3, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:done d 12 cases 215 bad 1 t 2.7
+deep/zhang_snp/lor_k3.log:FAIL (4, 3, 3, 3) (2, 1) m 4 ('HESSIAN', (5, 3, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (3, 3, 3, 3, 1) (2, 1) m 5 ('HESSIAN', (4, 3, 2, 1, 1), 2)
+deep/zhang_snp/lor_k3.log:done d 13 cases 430 bad 3 t 7.4
+deep/zhang_snp/lor_k3.log:FAIL (5, 3, 3, 3) (2, 1) m 4 ('HESSIAN', (6, 3, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (4, 4, 3, 3) (2, 1) m 4 ('HESSIAN', (5, 4, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (4, 3, 3, 3, 1) (2, 1) m 5 ('HESSIAN', (5, 3, 2, 1, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (3, 3, 3, 3, 2) (2, 1) m 5 ('HESSIAN', (4, 3, 2, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:done d 14 cases 788 bad 7 t 20.4
+deep/zhang_snp/lor_k3.log:FAIL (6, 3, 3, 3) (2, 1) m 4 ('HESSIAN', (7, 3, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (5, 4, 3, 3) (2, 1) m 4 ('HESSIAN', (6, 4, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (5, 3, 3, 3, 1) (2, 1) m 5 ('HESSIAN', (6, 3, 2, 1, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (4, 4, 4, 3) (2, 1) m 4 ('HESSIAN', (6, 4, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (4, 4, 3, 3, 1) (2, 1) m 5 ('HESSIAN', (5, 4, 2, 1, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (4, 3, 3, 3, 2) (2, 1) m 5 ('HESSIAN', (5, 3, 2, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:FAIL (3, 3, 3, 3, 3) (2, 1) m 5 ('HESSIAN', (4, 3, 3, 2, 1), 2)
+deep/zhang_snp/lor_k3.log:done d 15 cases 1373 bad 14 t 52.8
+deep/zhang_snp/lor_k4.log:FAIL (4, 4, 4, 4) (2, 2) m 4 ('HESSIAN', (6, 5, 2, 1), 2)
+deep/zhang_snp/lor_k4.log:FAIL (4, 4, 4, 4) (2, 1, 1) m 4 ('HESSIAN', (6, 4, 3, 1), 2)
+deep/zhang_snp/lor_k4.log:done d 16 cases 15 bad 2 t 3.2
+deep/zhang_snp/lor_k4.log:FAIL (5, 4, 4, 4) (2, 2) m 4 ('HESSIAN', (7, 5, 2, 1), 2)
+deep/zhang_snp/lor_k4.log:FAIL (5, 4, 4, 4) (2, 1, 1) m 4 ('HESSIAN', (7, 4, 3, 1), 2)
+deep/zhang_snp/lor_k4.log:done d 17 cases 45 bad 4 t 12.7
+deep/zhang_snp/lor_k4.log:FAIL (6, 4, 4, 4) (2, 2) m 4 ('HESSIAN', (8, 5, 2, 1), 2)
+deep/zhang_snp/lor_k4.log:FAIL (6, 4, 4, 4) (2, 1, 1) m 4 ('HESSIAN', (8, 4, 3, 1), 2)
+deep/zhang_snp/lor_k4.log:FAIL (5, 5, 4, 4) (2, 2) m 4 ('HESSIAN', (7, 6, 2, 1), 2)
+deep/zhang_snp/lor_k4.log:FAIL (5, 5, 4, 4) (2, 1, 1) m 4 ('HESSIAN', (7, 5, 3, 1), 2)
+deep/zhang_snp/lor_k4.log:done d 18 cases 120 bad 8 t 51.6
+deep/zhang_snp/hess_k2.log:done d 4 k 2 checks 6 fails 0
+deep/zhang_snp/hess_k2.log:done d 5 k 2 checks 16 fails 0
+deep/zhang_snp/hess_k2.log:done d 6 k 2 checks 50 fails 0
+deep/zhang_snp/hess_k2.log:done d 7 k 2 checks 96 fails 0
+deep/zhang_snp/hess_k2.log:done d 8 k 2 checks 196 fails 0
+deep/zhang_snp/hess_k2.log:done d 9 k 2 checks 320 fails 0
+deep/zhang_snp/hess_k2.log:done d 10 k 2 checks 540 fails 0
+deep/zhang_snp/hess_k2.log:done d 11 k 2 checks 800 fails 0
+deep/zhang_snp/hess_k3.log:done d 9 k 3 checks 24 fails 0
+deep/zhang_snp/hess_k3.log:done d 10 k 3 checks 54 fails 0
+deep/zhang_snp/hess_k3.log:done d 11 k 3 checks 150 fails 0
