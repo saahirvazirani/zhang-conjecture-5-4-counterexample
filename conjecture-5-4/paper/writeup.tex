@@ -94,11 +94,14 @@ $m=|\lambda|$ variables), we found:
 \begin{itemize}
 \item Rank 2: no failure for $|\lambda|\le15$ with $m\le6$, nor for $|\lambda|\le11$ with $m\le|\lambda|$.
 \item Rank 3: no failure for $|\lambda|\le11$, with any $m\le|\lambda|$. The first failure is $\lambda=(3,3,3,3)$,
-$|\lambda|=12$. There are 14 failing pairs with $|\lambda|\le15$, all with $\nu=(2,1)$.
-\item Rank 4 ($|\lambda|=16,17,18$, $m\le4$): 8 failures, with $\nu=(2,2)$ and $\nu=(2,1,1)$.
+$|\lambda|=12$. With $m\le|\lambda|$ there are 18 failing pairs with $|\lambda|\le15$, all with $\nu=(2,1)$
+(14 of them already fail with $m\le5$).
+\item Rank 4 ($|\lambda|=16,17,18$, $m\le|\lambda|$): 16 failing pairs, with $\nu=(2,2)$ and $\nu=(2,1,1)$
+(8 of them already fail with $m\le4$).
 \end{itemize}
 So $\lambda=(3,3,3,3)$ is the smallest counterexample in $|\lambda|$, at least among $m\le|\lambda|$ variables for the
-Hessian condition. The complete log is \texttt{data/search\_log.txt}.
+Hessian condition. The capped runs are logged in \texttt{data/search\_log.txt}; the counts for all $m\le|\lambda|$ come from
+\texttt{code/supplementary/search\_hooks.py}.
 
 \section{Status}
 At the time of writing (December 2026) we found no earlier counterexample to Conjecture~5.4. We checked web search,

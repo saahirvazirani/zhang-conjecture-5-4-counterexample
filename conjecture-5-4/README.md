@@ -47,10 +47,10 @@ This example is minimal:
 
 - No rank-2 or rank-3 λ with |λ| ≤ 11 fails the Hessian condition in any m ≤ |λ| variables.
 - Rank 2 also passes the full Lorentzian test for |λ| ≤ 15 with m ≤ 6.
-- The failing pairs with |λ| ≤ 15 in rank 3 are 14 pairs, all with ν = (2,1).
-- Rank 4 at |λ| ≤ 18 has 8 failing pairs, with ν = (2,2) or (2,1,1).
+- Rank 3 with |λ| ≤ 15 has 18 failing pairs, all with ν = (2,1) (any m ≤ |λ|; 14 of them already fail with m ≤ 5).
+- Rank 4 with |λ| ≤ 18 has 16 failing pairs, with ν = (2,2) or (2,1,1) (any m ≤ |λ|; 8 of them already fail with m ≤ 4).
 
-See [`data/search_log.txt`](data/search_log.txt).
+See [`data/search_log.txt`](data/search_log.txt) (the capped Sage runs) and [`code/supplementary/search_hooks.py`](code/supplementary/search_hooks.py) (standard library only, all m ≤ |λ|).
 
 ## How to verify
 
